@@ -1,0 +1,21 @@
+{
+  "name": "cricket-tournament-system",
+  "version": "1.0.0",
+  "description": "Comprehensive cricket tournament scoring system with web and mobile apps",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:mobile": "cd mobile-app && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../mobile-app && npm install",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": ["cricket", "tournament", "scoring", "sports", "management"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
